@@ -22,4 +22,4 @@
 
 本专题的涉及的代码均托管在github，参考 [Porter应用](https://github.com/huaweicloud/spring-cloud-huawei-samples/tree/master/porter) 。开发者可以clone一份供学习使用，或者作为正式项目的模板使用。
 
-[Spring Cloud Huawei]: https://github.com/huaweicloud/spring-cloud-huawei/wiki)
+[Spring Cloud Huawei]: https://github.com/huaweicloud/spring-cloud-huawei/wiki
