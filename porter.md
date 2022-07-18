@@ -1,14 +1,8 @@
 # 应用开发最佳实践: 开发一个数据库应用
 
-本项目通过一个简单的数据库应用，展示使用[Spring Cloud Huawei][Spring Cloud Huawei]的最佳实践。首先给项目取一个简单的名字 `porter`， `porter` 项目包含如下章节内容：
+本项目通过一个简单的数据库应用，展示使用[Spring Cloud Huawei][Spring Cloud Huawei]的最佳实践。
 
-* [User Story](porter-application/user-story)
-* [微服务设计](porter-application/design)
-* [开发网关](porter-application/porter-gateway)
-* [开发Porter应用](porter-application/porter-app)
-* [开发文件业务和用户中心](porter-application/dev-services)
-* [使用MyBatis访问数据库](porter-application/dev-mybatis)
-* [进行认证和鉴权设计](porter-application/authentication)
+首先给项目取一个简单的名字 `porter`。
 
 示例项目的出发点是帮助开发者开发一个完整的微服务应用。通过一个典型的应用场景，展现一个微服务应用需要解决哪些问题，在不同的章节里面，会详细解释解决这些问题的技术原理和实现过程。
 
